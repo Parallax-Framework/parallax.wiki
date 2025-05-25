@@ -102,6 +102,8 @@ This allows other parts of your code or other addons to respond to events you de
 * **Avoid Overriding**: Prefer using `hook.Add` over overriding existing functions to maintain compatibility.
 * **Documentation**: Keep your hooks well-documented for maintainability.
 
+By understanding and utilizing hooks effectively, you can create responsive and modular code within the Parallax framework.
+
 ---
 
-By understanding and utilizing hooks effectively, you can create responsive and modular code within the Parallax framework.
+Next: [Database & Config](./Database) — learn how to store and load data with SQLite or MySQL.
